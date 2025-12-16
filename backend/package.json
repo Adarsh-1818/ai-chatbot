@@ -1,0 +1,11 @@
+{
+  "name": "ai-support-backend",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "openai": "^4.38.2",
+    "sqlite3": "^5.1.7"
+  }
+}
